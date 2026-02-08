@@ -47,6 +47,22 @@ No test framework is configured yet. When tests are added, document:
 - Use clear, descriptive commit messages
 - Branch names for Claude Code sessions follow the pattern `claude/<description>`
 
+### Repository Naming SoP
+
+All repositories under the ClaudeCapsuleer umbrella follow this naming standard:
+
+- **Prefix**: `ClaudeCapsuleer-` for all related projects
+- **Format**: Kebab-case — `ClaudeCapsuleer-<ShortDescriptiveName>`
+- **No spaces, no underscores, no trailing "project"**
+
+Examples:
+- `ClaudeCapsuleer` — this root/first repository
+- `ClaudeCapsuleer-ImageAnalysis`
+- `ClaudeCapsuleer-ChatBot`
+- `ClaudeCapsuleer-DataPipeline`
+
+When creating a new repository, always apply this convention.
+
 ## Key Architectural Decisions
 
 Document significant design choices here as the project develops.
